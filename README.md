@@ -14,8 +14,9 @@
  <img src="https://streak-stats.demolab.com/?user=siji1007&theme=blueberry&hide_border=true" alt="GitHub Streak" />
  </p>
 <p align="center">
- <img src="https://workers.dev" alt="GitHub Activity Graph" />
-
+  <a href="https://github.com/siji1007">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=siji1007&bg_color=090C10&color=10B981&line=00FF66&point=10B981&area=true&hide_border=true" alt="CJ's GitHub activity graph" />
+  </a>
 </p>
 
 
